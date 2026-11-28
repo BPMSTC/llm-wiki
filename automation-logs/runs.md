@@ -135,3 +135,7 @@ Outcome values: `ok-pushed` (ran, committed, pushed), `ok-noop` (ran, nothing to
 | 2026-11-19T06:00:02 | ingest | ok-noop | 0 | 20s | Nothing to ingest/synthesize. |
 | 2026-11-20T08:20:24 | ingest | ok-noop | 0 | 2m58s | Nothing to ingest/synthesize. |
 | 2026-11-21T07:54:57 | ingest | ok-noop | 0 | 36s | Nothing to ingest/synthesize. |
+| 2026-11-23T07:50:08 | synthesize | fail-pull | 0 | 3s | git pull --ff-only failed (exit 128); history may have diverged. |
+| 2026-11-23T07:50:08 | ingest | fail-pull | 0 | 2s | git pull --ff-only failed (exit 128); history may have diverged. |
+| 2026-11-27T07:56:23 | ingest | fail-pull | 0 | 7s | git pull --ff-only failed (exit ); history may have diverged. |
+| 2026-11-28T06:00:03 | ingest | ok-noop | 0 | 20s | Nothing to ingest/synthesize. |
