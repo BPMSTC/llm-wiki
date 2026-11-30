@@ -23,3 +23,4 @@ Format: `- YYYY-MM-DDTHH:MM <operation>: <description>`
 - 2026-10-04T16:00 synthesis: wrote [[synthesis/2026-W40]] — no ingests this week (inbox empty every scheduled run, 2026-09-28 through 2026-10-04); nothing to synthesize.
 - 2026-10-11T12:00 synthesis: wrote [[synthesis/2026-W41]] — no ingests this week (inbox empty every scheduled run, 2026-10-05 through 2026-10-11); nothing to synthesize.
 - 2026-11-03T12:00 synthesis: wrote [[synthesis/2026-W45]] — no ingests this week (inbox empty every scheduled run, 2026-10-27 through 2026-11-03); nothing to synthesize.
+- 2026-11-29T12:00 synthesis: wrote [[synthesis/2026-W48]] — no ingests this week (inbox empty every scheduled run, 2026-11-22 through 2026-11-29); nothing to synthesize.
